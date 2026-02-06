@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Installation - LernApp</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 32px;
+        }
+        h2 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+        .device {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 5px solid #667eea;
+        }
+        .step {
+            margin: 15px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        .step::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: transform 0.3s;
+        }
+        .button:hover {
+            transform: translateY(-3px);
+        }
+        .warning {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .success {
+            background: #d4edda;
+            border-left: 5px solid #28a745;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        code {
+            background: #f8f9fa;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #e83e8c;
+        }
+        .emoji {
+            font-size: 48px;
+            text-align: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">📱</div>
+        <h1>🎓 LernApp - Installations-Anleitung</h1>
+        <p style="font-size: 18px; color: #666; margin-bottom: 30px;">
+            Installiere die App auf deinem Tablet und nutze sie wie eine native App - auch offline!
+        </p>
+
+        <div class="device">
+            <h2>🍎 iPad / iPhone (Safari)</h2>
+            <div class="step">Öffne Safari und navigiere zu dieser Datei (<code>index.html</code>)</div>
+            <div class="step">Tippe auf das <strong>Teilen-Symbol</strong> (Rechteck mit Pfeil nach oben) unten in der Mitte</div>
+            <div class="step">Scrolle in der Aktionsliste nach unten</div>
+            <div class="step">Wähle <strong>"Zum Home-Bildschirm"</strong></div>
+            <div class="step">Passe den Namen an (z.B. "LernApp")</div>
+            <div class="step">Tippe auf <strong>"Hinzufügen"</strong></div>
+            <div class="success">
+                ✅ Die App erscheint jetzt auf deinem Homescreen mit einem schönen Icon!
+            </div>
+        </div>
+
+        <div class="device">
+            <h2>🔥 Fire Tablet (Amazon)</h2>
+            <div class="step">Kopiere den gesamten <code>publish</code> Ordner auf dein Fire Tablet</div>
+            <div class="step">Öffne die <strong>Dokumente-App</strong> oder einen Datei-Manager</div>
+            <div class="step">Navigiere zum <code>publish</code> Ordner</div>
+            <div class="step">Tippe auf <code>index.html</code></div>
+            <div class="step">Wähle <strong>Silk Browser</strong> zum Öffnen</div>
+            <div class="step">Im Silk Browser: Tippe auf die <strong>drei Punkte</strong> (⋮)</div>
+            <div class="step">Wähle <strong>"Zur Startseite hinzufügen"</strong> oder erstelle ein <strong>Lesezeichen</strong></div>
+            <div class="success">
+                ✅ Jetzt kannst du die App über Lesezeichen oder Startseite schnell öffnen!
+            </div>
+        </div>
+
+        <div class="device">
+            <h2>🤖 Android Tablet (Chrome)</h2>
+            <div class="step">Kopiere den <code>publish</code> Ordner auf dein Tablet</div>
+            <div class="step">Öffne <strong>Chrome Browser</strong></div>
+            <div class="step">Navigiere zu <code>file:///speicherort/publish/index.html</code></div>
+            <div class="step">Tippe auf die <strong>drei Punkte</strong> (⋮) oben rechts</div>
+            <div class="step">Wähle <strong>"Zum Startbildschirm hinzufügen"</strong></div>
+            <div class="step">Bestätige mit <strong>"Hinzufügen"</strong></div>
+            <div class="success">
+                ✅ Die App wird als Icon auf deinem Homescreen installiert!
+            </div>
+        </div>
+
+        <h2>📂 Datei-Transfer Methoden</h2>
+        <div class="warning">
+            <strong>Wähle eine Methode, um den publish-Ordner auf dein Tablet zu übertragen:</strong>
+            <ul style="margin-top: 15px; padding-left: 20px;">
+                <li><strong>USB-Kabel:</strong> Verbinde dein Tablet mit dem PC und kopiere den Ordner direkt</li>
+                <li><strong>Cloud:</strong> Lade den Ordner auf Dropbox, Google Drive oder OneDrive hoch</li>
+                <li><strong>E-Mail:</strong> Packe den Ordner als ZIP und sende ihn dir selbst</li>
+                <li><strong>SD-Karte:</strong> Kopiere auf SD-Karte und stecke sie ins Tablet (Fire Tablet)</li>
+                <li><strong>AirDrop:</strong> Nur für Apple-Geräte</li>
+            </ul>
+        </div>
+
+        <h2>✨ Features der Web-App</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0;">
+            <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; text-align: center;">
+                <div style="font-size: 32px; margin-bottom: 10px;">📴</div>
+                <strong>Offline nutzbar</strong>
+                <p style="color: #666; font-size: 14px; margin-top: 5px;">Kein Internet nötig</p>
+            </div>
+            <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; text-align: center;">
+                <div style="font-size: 32px; margin-bottom: 10px;">🚀</div>
+                <strong>Schnell</strong>
+                <p style="color: #666; font-size: 14px; margin-top: 5px;">Gecachte Daten</p>
+            </div>
+            <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; text-align: center;">
+                <div style="font-size: 32px; margin-bottom: 10px;">💾</div>
+                <strong>Fortschritt</strong>
+                <p style="color: #666; font-size: 14px; margin-top: 5px;">Wird gespeichert</p>
+            </div>
+            <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; text-align: center;">
+                <div style="font-size: 32px; margin-bottom: 10px;">🎨</div>
+                <strong>App-like</strong>
+                <p style="color: #666; font-size: 14px; margin-top: 5px;">Vollbild-Modus</p>
+            </div>
+        </div>
+
+        <h2>📚 Inhalt der App</h2>
+        <ul style="line-height: 2; padding-left: 20px;">
+            <li>📖 <strong>3.000 Vokabeln</strong> (150 pro Level × 20 Levels)</li>
+            <li>💬 <strong>800 Sätze & Phrasen</strong> (40 pro Level × 20 Levels)</li>
+            <li>📝 <strong>Grammatik-Tests</strong> mit Erklärungen</li>
+            <li>🗂️ <strong>Karteikarten</strong> zum Lernen</li>
+            <li>📋 <strong>Listen</strong> mit Suchfunktion</li>
+            <li>🔊 <strong>Audio-Funktion</strong> für alle Wörter und Sätze</li>
+            <li>⭐ <strong>Fortschritts-Tracking</strong> mit Sternen</li>
+            <li>👤 <strong>Mehrere Profile</strong> möglich</li>
+        </ul>
+
+        <div class="success" style="margin-top: 40px; text-align: center;">
+            <h3 style="margin-bottom: 15px;">Bereit zum Starten?</h3>
+            <a href="index.html" class="button">🚀 App öffnen</a>
+            <p style="color: #666; margin-top: 15px;">Viel Erfolg beim Lernen!</p>
+        </div>
+
+        <div class="warning" style="margin-top: 30px;">
+            <strong>💡 Tipp:</strong> Nachdem du die App zum Homescreen hinzugefügt hast, kannst du sie durch Antippen des Icons starten - genau wie eine normale App!
+        </div>
+    </div>
+</body>
+</html>
